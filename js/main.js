@@ -82,7 +82,7 @@ function drawHours() {
   const n = Object.fromEntries(new Intl.DateTimeFormat('en-GB', { timeZone: 'Asia/Kolkata', weekday: 'long', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).formatToParts(new Date()).map(x => [x.type, x.value]));
   const i = REST.findIndex(d => d[0] === n.weekday), t = n.hour + ':' + n.minute, [, from, to] = REST[i], next = REST[(i + 1) % 7], open = t >= from && t < to;
   const say = open ? `Open now until ${clock(to)}` : t < from ? `Opens today at ${clock(from)}` : `Opens tomorrow at ${clock(next[1])}`;
-  all('.open').forEach(e => { e.textContent = say; e.classList.toggle('yes', open); });
+  all('.info .open').forEach(e => { e.textContent = say; e.classList.toggle('yes', open); });
 }
 const nice = k => new Date(k + 'T12:00').toLocaleDateString('en-IN', { weekday: 'long', day: 'numeric', month: 'long' });
 const fresh = () => ({ step: 0, visit: 'first', concern: 'Something else', date: '', slot: '', name: '', phone: '', note: '' });
