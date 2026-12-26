@@ -4,11 +4,11 @@
 @font-face{font-family:Poppins;src:url(../fonts/poppins-700.woff2) format("woff2");font-weight:700;font-display:swap}
 /* Figtree is only the lettering of the logo */
 @font-face{font-family:Figtree;src:url(../fonts/figtree.woff2) format("woff2");font-weight:300 900;font-display:swap}
-:root{color-scheme:light dark;
+:root{color-scheme:only light;
 --bg:light-dark(#fff,#0e1a16);--ink:light-dark(#14261f,#edf4ef);--soft:light-dark(#53645c,#a8bab1);--tint:light-dark(#f6f8f4,#13211b);--card:light-dark(#fff,#182b24);--line:light-dark(#e2e8e2,#2f4339);
 --green:#17503f;--cta:#e9a13a;--act:light-dark(#17503f,#f5c878);--on:light-dark(#fff,#0c2119);--sage:light-dark(#e6f0ea,#22392f);--coral:light-dark(#c27710,#f5c878);--warn:light-dark(#fdebe5,#432a22);--warnink:light-dark(#7d2c14,#ffc9b8);
 --field:light-dark(#7b8c83,#7d9488);--r:20px;--shade:0 1px 2px #14261f0a,0 12px 32px -16px #14261f29}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:92px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Poppins,system-ui,sans-serif;overflow-x:clip}
